@@ -1,0 +1,23 @@
+[default]
+locale = "en-us"
+extend-ignore-re = ["np\\.arange"]
+
+[default.extend-words]
+thd = "thd"
+ist = "ist"
+thm = "thm"
+# Proper author names appearing in bibliography and citations
+Pease = "Pease"
+Claus = "Claus"
+Bootle = "Bootle"
+Meni = "Meni"
+Damon = "Damon"
+Ofer = "Ofer"
+# Citation key and acronym for the COMIT paper
+comit = "comit"
+COMIT = "COMIT"
+# Original paper titles preserved verbatim in bibliography and prose
+combatting = "combatting"
+Combatting = "Combatting"
+decentralised = "decentralised"
+generalised = "generalised"
